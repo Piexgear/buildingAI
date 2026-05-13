@@ -5,14 +5,12 @@ This is my first AI that failed and im sure that it is because of the data that 
 
 # Training
 
-1. If you would like to change the dataset you may do so. 
-
-2. Make sure to run the main.py by typing this command: 
+1. Make sure to run the main.py by typing this command: 
     python main.py / py main.py / python3 main.py
 
-3. make sure that you change the h5 file name so it matches your data. you can do so in main.py row 167 and 168. 
+2. make sure that you change the h5 file name so it matches your data. you can do so in main.py row 167 and 168. 
 
-4. the training takes a good amount of time if you use the same amount of data that i used. 
+2. the training takes a good amount of time if you use the same amount of data that i used. 
 
 ===================================================================================================
 
