@@ -1,2 +1,4 @@
 .venv
-cat_dog_classifier.h5
+.h5
+.keras
+.zip
